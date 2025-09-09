@@ -1,0 +1,24 @@
+{
+ "students":[
+  { "id": 1, "name": "Rahul Sharma", "rollNo": "101", "attendance": "Present" },
+  { "id": 2, "name": "Priya Singh", "rollNo": "102", "attendance": "Absent" },
+  { "id": 3, "name": "Amit Verma", "rollNo": "103", "attendance": "Present" },
+  { "id": 4, "name": "Neha Gupta", "rollNo": "104", "attendance": "Present" },
+  { "id": 5, "name": "Suresh Kumar", "rollNo": "105", "attendance": "Absent" },
+  { "id": 6, "name": "Anjali Mehta", "rollNo": "106", "attendance": "Present" },
+  { "id": 7, "name": "Ravi Patel", "rollNo": "107", "attendance": "Absent" },
+  { "id": 8, "name": "Sneha Iyer", "rollNo": "108", "attendance": "Present" },
+  { "id": 9, "name": "Arjun Reddy", "rollNo": "109", "attendance": "Present" },
+  { "id": 10, "name": "Meena Nair", "rollNo": "110", "attendance": "Absent" },
+  { "id": 11, "name": "Karan Malhotra", "rollNo": "111", "attendance": "Present" },
+  { "id": 12, "name": "Pooja Das", "rollNo": "112", "attendance": "Present" },
+  { "id": 13, "name": "Vikram Joshi", "rollNo": "113", "attendance": "Absent" },
+  { "id": 14, "name": "Alok Pandey", "rollNo": "114", "attendance": "Present" },
+  { "id": 15, "name": "Ritu Saxena", "rollNo": "115", "attendance": "Absent" },
+  { "id": 16, "name": "Manoj Yadav", "rollNo": "116", "attendance": "Present" },
+  { "id": 17, "name": "Divya Kapoor", "rollNo": "117", "attendance": "Present" },
+  { "id": 18, "name": "Akash Jain", "rollNo": "118", "attendance": "Absent" },
+  { "id": 19, "name": "Sunita Rao", "rollNo": "119", "attendance": "Present" },
+  { "id": 20, "name": "Deepak Chawla", "rollNo": "120", "attendance": "Absent" }
+]
+}
